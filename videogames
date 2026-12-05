@@ -1125,6 +1125,7 @@
 3D GAME LIBRARY
 3D Game Library
 3D PRINTER MANAGER
+3D PRINTING STORE SIMULATOR
 3D PUZZLE   Steampunk City
 3D PUZZLE - STEAMPUNK CITY
 3D PUZZLE - Steampunk City
@@ -1132,6 +1133,7 @@
 3D PUZZLE Dark Fantasy
 3D PUZZLE MAKER
 3D Printer Manager
+3D Printing Store Simulator
 3D Puzzle Maker
 3D REALMS
 3D REALMS ENTERTAINMENT
@@ -1153,6 +1155,7 @@
 3DPUZZLE-SteampunkCity
 3DPUZZLEDarkFantasy
 3DPrinterManager
+3DPrintingStoreSimulator
 3DPuzzleMaker
 3DREALMS
 3DREALMSENTERTAINMENT
@@ -1186,6 +1189,7 @@
 3d
 3d game library
 3d printer manager
+3d printing store simulator
 3d puzzle - steampunk city
 3d puzzle dark fantasy
 3d puzzle maker
@@ -3349,6 +3353,7 @@ ALCUIN
 ALCUIN ALCUIN
 ALCUINALCUIN
 ALDARIS
+ALDERUN
 ALE ABBEY - MONASTERY BREWERY TYCOON
 ALEBOUND
 ALEK
@@ -6331,6 +6336,7 @@ Alcuin
 Alcuin Alcuin
 AlcuinAlcuin
 Aldaris
+Alderun
 Ale Abbey   Monastery Brewery Tycoon
 Ale Abbey - Monastery Brewery Tycoon
 AleAbbey-MonasteryBreweryTycoon
@@ -25690,6 +25696,7 @@ DIRECTOR
 DIRGE OF SORROWS: A NATION REBORN
 DIRT CLICKER
 DIRT SPOON IN ANOTHER WORLD DEMO
+DIRT TOWN
 DIRTBAG MAHJONG
 DIRTY AIR
 DIRTY BUSINESS
@@ -29256,8 +29263,10 @@ Dirge of Sorrows: A Nation Reborn
 DirgeofSorrows:ANationReborn
 Dirt Clicker
 Dirt Spoon in Another World Demo
+Dirt Town
 DirtClicker
 DirtSpooninAnotherWorldDemo
+DirtTown
 Dirty Air
 Dirty Business
 Dirty Fantasy
@@ -31793,6 +31802,7 @@ ELWOOD O'NEIL
 ELWOOD ONEIL
 ELWOODO'NEIL
 ELWOODONEIL
+ELYA
 ELYSIE
 ELYSIUM : BLUE DEN MANSION
 ELYSIUM : Blue Den Mansion
@@ -32008,6 +32018,7 @@ ENEMYUNKNOWN
 ENERGY
 ENFANT
 ENFORA STAR
+ENFORCERS REVOLT
 ENGINE
 ENGINE SOFTWARE
 ENGINE TURBOGRAPHX
@@ -33475,6 +33486,7 @@ Elwood O'Neil
 Elwood ONeil
 ElwoodO'Neil
 ElwoodONeil
+Elya
 Elysie
 Elysium Elect
 ElysiumElect
@@ -33715,6 +33727,8 @@ EnemyUnknown
 Energy
 Enfora Star
 EnforaStar
+Enforcers Revolt
+EnforcersRevolt
 Engine
 Engine Software
 Engine TurboGraphx
@@ -35070,6 +35084,7 @@ FAWE
 FAWN THE FLORIST
 FAY
 FAYBOUND : VEILS OF MAGIC
+FAYFEATHER
 FAZZY
 FBOY
 FBS
@@ -35556,6 +35571,7 @@ FISH HUNTERS 🐟 SUPPORTER PACK
 FISH HUNTERS: MOST LETHAL FISHING SIMULATOR 🐟
 FISH KISSER
 FISH LAB DEMO
+FISH ON THE FLOOR
 FISH TO CATS: CATCH & FEED
 FISH TO DISH: IDLE SUSHI
 FISH WITH FRIENDS
@@ -35781,6 +35797,7 @@ FLIPSIDE5
 FLIPTO
 FLIRT SIMULATOR
 FLIRTING WITH GIRLS IN FANTASY WORLD
+FLOAT YOUR GOAT
 FLOATING ISLE DAYS
 FLOCK AROUND
 FLOOD
@@ -37327,6 +37344,7 @@ Fawe
 Fawn The Florist
 FawnTheFlorist
 Fay
+FayFeather
 Faybound : Veils of Magic
 Faybound:VeilsofMagic
 Fazzy
@@ -37909,6 +37927,7 @@ Fish Hunters 🐟 Supporter Pack
 Fish Hunters: Most Lethal Fishing Simulator ?
 Fish Hunters: Most Lethal Fishing Simulator 🐟
 Fish Lab Demo
+Fish on the Floor
 Fish to Cats: Catch   Feed
 Fish to Cats: Catch & Feed
 Fish to Dish: Idle Sushi
@@ -37976,6 +37995,7 @@ FishingontheFly
 Fishing：Across china
 Fishing：Acrosschina
 Fishlabs
+FishontheFloor
 FishtoCats:Catch&Feed
 FishtoDish:IdleSushi
 FishwithFriends
@@ -38219,6 +38239,8 @@ Flirt Simulator
 FlirtSimulator
 Flirting With Girls in Fantasy World
 FlirtingWithGirlsinFantasyWorld
+Float Your Goat
+FloatYourGoat
 Floating Isle Days
 FloatingIsleDays
 Flock Around
@@ -40220,6 +40242,7 @@ GET OUT! Demo
 GET SET
 GET SET GAMES
 GET TO ORBIT
+GET YOUR CARDS IN A ROW
 GET'TRUMP`ED TRIVIA
 GET0UT
 GETAWAY
@@ -40658,6 +40681,7 @@ GOBLIN CLEANUP
 GOBLIN DISH
 GOBLIN GOOPMAXXING
 GOBLIN LORD WANTS ME TO BECOME A VIRGIN WIZARD BY MANAGING THE BROTHEL!?
+GOBLIN MUST CLEAN
 GOBLIN QUEST III
 GOBLIN SOLITAIRE
 GOBLIN VS PRINCESS
@@ -42464,6 +42488,7 @@ Get Set
 Get Set Games
 Get TRUMP`ed Trivia
 Get To Orbit
+Get Your Cards in a Row
 Get'TRUMP`ed Trivia
 Get'TRUMP`edTrivia
 GetClucked
@@ -42472,6 +42497,7 @@ GetOffWork
 GetSet
 GetSetGames
 GetToOrbit
+GetYourCardsinaRow
 Getaway
 GetawayThe
 Getting Inside: Hentai Story
@@ -42944,6 +42970,7 @@ Goblin Cleanup
 Goblin Dish
 Goblin Goopmaxxing
 Goblin Lord wants me to become a Virgin Wizard by Managing The Brothel!?
+Goblin Must Clean
 Goblin Quest III
 Goblin Solitaire
 Goblin VS Princess
@@ -42960,6 +42987,7 @@ GoblinCleanup
 GoblinDish
 GoblinGoopmaxxing
 GoblinLordwantsmetobecomeaVirginWizardbyManagingTheBrothel!?
+GoblinMustClean
 GoblinQuestIII
 GoblinSolitaire
 GoblinVSPrincess
@@ -44557,6 +44585,7 @@ HATSUNEMIKUPROJECTDIVA
 HATSUNEMINASE
 HATTER
 HAUNT
+HAUNTED HOUSE HELLSHIFT
 HAUNTED HOUSE RENOVATOR
 HAUNTED ROOM : 205
 HAUNTED: VILLAGE
@@ -45130,6 +45159,7 @@ HEROES OF MIGHT AND MAGIC III: HORN OF THE ABYSS
 HEROES OF MIGHT AND MAGIC: OLDEN ERA
 HEROES OF MOUNT DRAGON
 HEROES OF RETRIBUTION DEMO
+HEROES OF THE FORGOTTEN LAND
 HEROES OF THE SEVEN ISLANDS
 HEROES OF THE TRIANGLE: MASK RUSH
 HEROES UNHINGED
@@ -46634,10 +46664,12 @@ HatsuneMikuLogicPaintS+
 HatsuneMikuProjectDIVA
 HatsuneMinase
 Hatter
+Haunted House Hellshift
 Haunted House Renovator
 Haunted Room : 205
 Haunted: Village
 Haunted:Village
+HauntedHouseHellshift
 HauntedHouseRenovator
 HauntedManager
 HauntedRoom:205
@@ -47486,6 +47518,7 @@ Heroes of Might and Magic III: Horn of the Abyss
 Heroes of Might and Magic: Olden Era
 Heroes of Mount Dragon
 Heroes of Retribution Demo
+Heroes of the Forgotten Land
 Heroes of the Seven Islands
 Heroes of the Triangle: Mask Rush
 Heroes' Call   A Casual MMO Guild Sim
@@ -47515,6 +47548,7 @@ HeroesofMightandMagic:OldenEra
 HeroesofMightandMagicIII:HornoftheAbyss
 HeroesofMountDragon
 HeroesofRetributionDemo
+HeroesoftheForgottenLand
 HeroesoftheSevenIslands
 HeroesoftheTriangle:MaskRush
 Herofrenia Infinite Hyperdeath
@@ -57992,6 +58026,7 @@ LOST
 LOST : TABOO FOREST
 LOST AND FOUND CO.
 LOST ARTIFACTS THE GHOST OF FLORENCE
+LOST BITCOIN
 LOST BOYS
 LOST CASTLE / 失落城堡
 LOST CASTLE 2
@@ -60434,6 +60469,7 @@ LosslessScaling
 Lost
 Lost : Taboo Forest
 Lost Artifacts The Ghost of Florence
+Lost Bitcoin
 Lost Boys
 Lost Castle / ????
 Lost Castle / 失落城堡
@@ -60483,6 +60519,7 @@ Lost my Collection of 600 Stars
 Lost on Cow Island
 Lost:TabooForest
 LostArtifactsTheGhostofFlorence
+LostBitcoin
 LostBoys
 LostCastle/失落城堡
 LostCastle2
@@ -63933,6 +63970,7 @@ MOONCRAFT
 MOONDUSK MASQUERADE
 MOONFALL: PROTOCOL
 MOONLIGHT CHESS
+MOONLIGHT CORNELIA
 MOONLIGHT PEAKS
 MOONLIGHT PEAKS - ART BOOK
 MOONLIGHT PEAKS ORIGINAL SOUNDTRACK
@@ -63940,6 +63978,7 @@ MOONLIGHT TRAVELER
 MOONLIGHTER
 MOONLIGHTER 2: THE ENDLESS VAULT
 MOONLIT CAT DINER
+MOONLIT JOURNEY:  HOMESTEAD
 MOONLOST
 MOONMAN: THE GAME
 MOONMAN:THEGAME
@@ -64588,6 +64627,7 @@ MY NEET LIFE
 MY NEKO PET
 MY NEW COMPUTER
 MY OPPAI MOMMY MAKES ME WANT TO SPILL ALL OF MY COMPANY SECRETS
+MY OTAKU GIRLFRIEND
 MY PARTY IS GRINDING
 MY PARTY IS GRINDING - STASH PACK II
 MY PARTY IS GRINDING - VANGUARD PARTY
@@ -68035,12 +68075,14 @@ MoonduskMasquerade
 Moonfall: Protocol
 Moonfall:Protocol
 Moonlight Chess
+Moonlight Cornelia
 Moonlight Peaks
 Moonlight Peaks   Art Book
 Moonlight Peaks - Art Book
 Moonlight Peaks Original Soundtrack
 Moonlight Traveler
 MoonlightChess
+MoonlightCornelia
 MoonlightPeaks
 MoonlightPeaks-ArtBook
 MoonlightPeaksOriginalSoundtrack
@@ -68049,7 +68091,9 @@ Moonlighter
 Moonlighter 2: The Endless Vault
 Moonlighter2:TheEndlessVault
 Moonlit Cat Diner
+Moonlit Journey:  Homestead
 MoonlitCatDiner
+MoonlitJourney:Homestead
 Moonripple Lake
 MoonrippleLake
 Moonshark
@@ -68712,6 +68756,7 @@ My Name is Mayo: Remayo
 My Neko Pet
 My New Computer
 My Oppai Mommy Makes Me Want To Spill All Of My Company Secrets
+My Otaku Girlfriend
 My Party Is Grinding
 My Party Is Grinding   Stash Pack II
 My Party Is Grinding   Vanguard Party
@@ -68841,6 +68886,7 @@ MyNameisMayo:Remayo
 MyNekoPet
 MyNewComputer
 MyOppaiMommyMakesMeWantToSpillAllOfMyCompanySecrets
+MyOtakuGirlfriend
 MyPartyIsGrinding
 MyPartyIsGrinding-StashPackII
 MyPartyIsGrinding-VanguardParty
@@ -69757,6 +69803,7 @@ NEW LIFE: SILENT RIVER
 NEW STAR
 NEW STAR GAMES
 NEW SUPER MARIO BROS
+NEW TRIVIA UNLOCKED!
 NEW WORLD
 NEW WORLD COMPUTING
 NEW YORK MYSTERIES: THE UNDYING COLLECTOR'S EDITION
@@ -69937,6 +69984,7 @@ NIGHT OF SEVEN DREAMS
 NIGHT OF THE LIVING BUBBLE
 NIGHT OF THE OLDBRAND
 NIGHT OF THE STARS
+NIGHT OF THE YOKAI
 NIGHT ON BALD MOUNTAIN
 NIGHT PATROL RULES
 NIGHT PATROL：BARRACKS
@@ -70469,6 +70517,7 @@ NOUVEAUX
 NOUVEAUX MEMBRES
 NOUVEAUXMEMBRES
 NOVA
+NOVA 2
 NOVA DROP
 NOVA GAMES
 NOVA GAMES LTD
@@ -70650,6 +70699,7 @@ NUMSKULLGAMES
 NUMÃ©RIQUE
 NUN AND VAMPIRE
 NUOXYGEN
+NURIA'S REDEMPTION
 NURNY BATTLES HD
 NUTS AND BOLTS
 NUUMONSTERS
@@ -71279,6 +71329,7 @@ New Life: SILENT RIVER
 New Star
 New Star Games
 New Super Mario Bros
+New Trivia Unlocked!
 New World
 New World Computing
 New York Mysteries: The Undying Collector s Edition
@@ -71298,6 +71349,7 @@ NewMonster
 NewStar
 NewStarGames
 NewSuperMarioBros
+NewTriviaUnlocked!
 NewWorld
 NewWorldComputing
 NewYorkMysteries:TheUndyingCollector'sEdition
@@ -71448,6 +71500,7 @@ Night of Nightmare
 Night of Seven Dreams
 Night of the Living Bubble
 Night of the Stars
+Night of the Yokai
 Night of the oldbrand
 Night on Bald Mountain
 NightAlley:ตรอกลวงดวงดับ
@@ -71523,6 +71576,7 @@ NightofNightmare
 NightofSevenDreams
 NightoftheLivingBubble
 NightoftheStars
+NightoftheYokai
 Nightoftheoldbrand
 NightonBaldMountain
 Nightork Adventures 3   Arena
@@ -72119,6 +72173,7 @@ Nouveaux
 Nouveaux membres
 Nouveauxmembres
 Nova
+Nova 2
 Nova Drop
 Nova Games
 Nova Games Ltd
@@ -72127,6 +72182,7 @@ Nova Roma
 Nova Slash
 Nova Survivors
 Nova Warp
+Nova2
 NovaDrop
 NovaGames
 NovaGamesLtd
@@ -72265,6 +72321,9 @@ NumÃ©rique
 Numérique
 Nun and Vampire
 NunandVampire
+Nuria s Redemption
+Nuria's Redemption
+Nuria'sRedemption
 Nuts and Bolts
 NutsandBolts
 Nuumonsters
@@ -73039,6 +73098,7 @@ ONE LAST RAID
 ONE LAST TOAST
 ONE MAN´S TRASH
 ONE MAN´S TRASH DEMO
+ONE MILLION CUBES
 ONE MORE 6IX
 ONE MORE ADVENTURE
 ONE MORE BUTTON
@@ -73073,6 +73133,7 @@ ONEECHANBARA
 ONEFLESH
 ONEIL
 ONEINTHEBACK
+ONEMILLIONCUBES
 ONEPIECE
 ONEPIECE:GRANDBATTLESWANCOLOSSEUM
 ONESKILL-DriveorFall
@@ -73135,6 +73196,7 @@ OOBLE GARDENS
 OOBLETS
 OOLA
 OOLO
+OOMI’S NOOK
 OOPS! INC. EMERGENCY CENTER
 OOPS! YOU'RE THE HERO!
 OORT PROTOCOL: PERIHELION
@@ -74526,6 +74588,9 @@ Ooble Gardens
 OobleGardens
 Ooblets
 Oola
+Oomi's Nook
+Oomi’s Nook
+Oomi’sNook
 Oops! INC. Emergency Center
 Oops! You re the Hero!
 Oops! You're the Hero!
@@ -75232,6 +75297,7 @@ PADDLE TOGETHER
 PADDLENOID DEMO
 PADGET
 PADWORX
+PAGANS
 PAGE
 PAGE 44
 PAGE 44 STUDIOS
@@ -76520,6 +76586,7 @@ PINK
 PINK BANNER
 PINK BED
 PINK DYE
+PINK LIGHT
 PINKBANNER
 PINKBED
 PINKDYE
@@ -76953,6 +77020,7 @@ PLUME
 PLUMO
 PLUMP! DUMB FROG POND
 PLUMY
+PLUNDERFALL
 PLUNGELO
 PLURALYS
 PLUS
@@ -78110,6 +78178,7 @@ PUZZLE BOBBLE
 PUZZLE BOBBLE EVERYBUBBLE!
 PUZZLE BOBBLE MINI
 PUZZLE DEPOT
+PUZZLE DUEL: ANIMAL GEM BATTLE
 PUZZLE FIREWORKS
 PUZZLE GAME
 PUZZLE JUNGLE
@@ -79662,9 +79731,11 @@ Pink
 Pink Banner
 Pink Bed
 Pink Dye
+Pink Light
 PinkBanner
 PinkBed
 PinkDye
+PinkLight
 Pinkybites Demo
 PinkybitesDemo
 Pinnacle
@@ -80239,6 +80310,7 @@ Plumo
 Plump! Dumb Frog Pond
 Plump!DumbFrogPond
 Plumy
+Plunderfall
 Plungelo
 Pluralys
 Plus
@@ -81636,6 +81708,7 @@ Puzzle Bobble
 Puzzle Bobble Everybubble!
 Puzzle Bobble Mini
 Puzzle Depot
+Puzzle Duel: Animal Gem Battle
 Puzzle Fireworks
 Puzzle Jungle
 Puzzle Kings
@@ -81660,6 +81733,7 @@ PuzzleBobble
 PuzzleBobbleEverybubble!
 PuzzleBobbleMini
 PuzzleDepot
+PuzzleDuel:AnimalGemBattle
 PuzzleFireworks
 PuzzleJungle
 PuzzleKings
@@ -83346,6 +83420,7 @@ RETURN MACHINE.LOVE()
 RETURN Machine.Love  
 RETURN Machine.Love()
 RETURN OF THE OBRA DINN
+RETURN TO CAMPUS II: BILLIONAIRE HEIR GOES TO SCHOOL
 RETURN TO COLLEGE
 RETURN TO DARK CASTLE
 RETURN TO LUMIA
@@ -85673,6 +85748,7 @@ Return
 Return Fire
 Return from Core
 Return of the Obra Dinn
+Return to Campus II: Billionaire Heir Goes to School
 Return to Dark Castle
 Return to Lumia
 Return to college
@@ -85682,6 +85758,7 @@ Returnal™
 ReturnfromCore
 ReturnoftheObraDinn
 Returns
+ReturntoCampusII:BillionaireHeirGoestoSchool
 ReturntoDarkCastle
 ReturntoLumia
 Returntocollege
@@ -88452,6 +88529,7 @@ SHAPEFIGHTER
 SHAPEGAMES
 SHAPEHERO FACTORY ORIGINAL SOUNDTRACK
 SHAPELAB
+SHAPELESS
 SHAPERAID
 SHAPES OF MEMORY: JIGSAW PUZZLE
 SHAPESFOUNDRY
@@ -89642,6 +89720,7 @@ SNAP & GRAB
 SNAPCATS
 SNAPSHOT SPIRIT LIVE!
 SNAPSHOTS
+SNATCHDECK
 SNATCHER
 SNAVENGER
 SNC
@@ -91215,6 +91294,7 @@ STILLTRACE
 STING
 STINGEREP1
 STITCHLINGS
+STOCK DEN
 STOCK FIGHTER
 STOCKAGE
 STOCKS
@@ -94050,6 +94130,7 @@ ShapeSweeper
 ShapeTogether
 Shapefighter
 Shapelab
+Shapeless
 ShapeofDreams
 Shapes of Memory: Jigsaw Puzzle
 ShapesFoundry
@@ -95543,6 +95624,7 @@ SnapCats
 Snapshot Spirit Live!
 SnapshotSpiritLive!
 Snapshots
+SnatchDeck
 Snatcher
 Snavenger
 Sneaky Bimbuls
@@ -97454,7 +97536,9 @@ StillintheFog
 Sting
 StingerEP1
 Stitchlings
+Stock Den
 Stock Fighter
+StockDen
 StockFighter
 Stocks
 Stolemates
@@ -99580,6 +99664,7 @@ TECH JUMP
 TECH TRAP
 TECHCHASE
 TECHCROUCH
+TECHFRONT
 TECHGUARDIAN: TERRITORY DEFENSE
 TECHIKU
 TECHJUMP
@@ -100231,6 +100316,7 @@ THE DARK RITES OF ARKHAM
 THE DARKBLADE
 THE DARKBLADE DEMO
 THE DARKNESS BELOW
+THE DARKSIDE DETECTIVE
 THE DEAD AWAIT
 THE DEAD HOUSE
 THE DEADALUS ENCOUNTER
@@ -100301,6 +100387,7 @@ THE EMPATHY ALGORITHM
 THE EMPTY EYES
 THE EMPTY HALLS
 THE ENCHANTED CRAYON
+THE ENCROACHING
 THE END GROWS
 THE END IS NIGH
 THE END OF GAMEPLAY
@@ -100444,6 +100531,7 @@ THE GROUNDSKEEPER
 THE GROVE
 THE GUEST
 THE GUEST: HOME ALONE
+THE GUIDING LIGHT
 THE GUIDING SPIRIT DEMO
 THE GUILD 1 REMAKE: EUROPA 1410
 THE GURGLING
@@ -101119,6 +101207,7 @@ THE WITCHER III: WILD HUNT
 THE WIZARD IS SUS
 THE WIZARD'S ASSISTANTS
 THE WOLF AMONG US REMASTERED
+THE WOLF OF TENGRI
 THE WOMAN ABOVE
 THE WOODMAN
 THE WOODS
@@ -101344,6 +101433,7 @@ THEWITCHER3WILDHUNT
 THEWITCHERIII
 THEWITCHERIII:WILDHUNT
 THEWITCHERIIIWILDHUNT
+THEWOLFOFTENGRI
 THEXDER
 THEXEN
 THEY COME IN BOXES
@@ -101638,11 +101728,13 @@ TIDUS
 TIDY & BRIGHT: TOGETHER AT THE CHRISTMAS MARKET
 TIDY MART
 TIDY SPOOLS
+TIDY TEDDY
 TIDY TOKENS
 TIDY UP
 TIDY UP CHRISTMAS SHOP
 TIDY UP HER TOYS DEMO
 TIDY UP THE BACKROOMS
+TIDY UP THE CHRISTMAS MARKET
 TIDY UP THE FLOWER SHOP
 TIDY UP THE GROCERY WAREHOUSE
 TIE
@@ -101786,6 +101878,7 @@ TINY
 TINY BIRDTOPIA
 TINY BOMBER DEMO
 TINY BOOKSHOP
+TINY BOOKSHOP - ARTS AND CRAFTS
 TINY BUNNY
 TINY CATCHER
 TINY CHEF
@@ -102368,6 +102461,7 @@ TOWEROFDRUAGA
 TOWERS HERITAGE DEMO
 TOWERSTUDIOS
 TOWN MASTER
+TOWN OF TINYSVILLE
 TOWN TO CITY
 TOWN TOWER
 TOWNBRAWL
@@ -103781,6 +103875,7 @@ TechJump
 TechWorld
 Techchase
 Techcrouch
+Techfront
 Techiku
 Techland
 Techmino Downstacking
@@ -104525,6 +104620,7 @@ The Dark Rites of Arkham
 The Darkblade
 The Darkblade Demo
 The Darkness Below
+The Darkside Detective
 The Dead Await
 The Dead House
 The DeadLine
@@ -104590,6 +104686,7 @@ The Empathy Algorithm
 The Empty Eyes
 The Empty Halls
 The Enchanted Crayon
+The Encroaching
 The End Grows
 The End Is Nigh
 The End of Gameplay
@@ -104725,6 +104822,7 @@ The Groundskeeper
 The Grove
 The Guest
 The Guest: Home Alone
+The Guiding Light
 The Guiding Spirit Demo
 The Guild 1 Remake: Europa 1410
 The Gurgling
@@ -105667,6 +105765,7 @@ TheDarkRitesofArkham
 TheDarkblade
 TheDarkbladeDemo
 TheDarknessBelow
+TheDarksideDetective
 TheDeadAwait
 TheDeadHouse
 TheDeadLine
@@ -105727,6 +105826,7 @@ TheEmpathyAlgorithm
 TheEmptyEyes
 TheEmptyHalls
 TheEnchantedCrayon
+TheEncroaching
 TheEndGrows
 TheEndIsNigh
 TheEndlessHarvest
@@ -105849,6 +105949,7 @@ TheGroundskeeper
 TheGrove
 TheGuest
 TheGuest:HomeAlone
+TheGuidingLight
 TheGuidingSpiritDemo
 TheGuild1Remake:Europa1410
 TheGurgling
@@ -106873,21 +106974,25 @@ Tidy   Bright: Together at the Christmas Market
 Tidy & Bright: Together at the Christmas Market
 Tidy Mart
 Tidy Spools
+Tidy Teddy
 Tidy Tokens
 Tidy Up
 Tidy Up Christmas Shop
 Tidy Up Her Toys Demo
 Tidy Up The Backrooms
+Tidy Up the Christmas Market
 Tidy Up the Flower Shop
 Tidy Up the Grocery Warehouse
 Tidy&Bright:TogetherattheChristmasMarket
 TidyMart
 TidySpools
+TidyTeddy
 TidyTokens
 TidyUp
 TidyUpChristmasShop
 TidyUpHerToysDemo
 TidyUpTheBackrooms
+TidyUptheChristmasMarket
 TidyUptheFlowerShop
 TidyUptheGroceryWarehouse
 Tie Me, Bind Me, HIT ME!
@@ -107062,6 +107167,8 @@ Tiny
 Tiny Birdtopia
 Tiny Bomber Demo
 Tiny Bookshop
+Tiny Bookshop   Arts and Crafts
+Tiny Bookshop - Arts and Crafts
 Tiny Bunny
 Tiny Catcher
 Tiny Chef
@@ -107105,6 +107212,7 @@ Tiny:TheLastWayfinder
 TinyBirdtopia
 TinyBomberDemo
 TinyBookshop
+TinyBookshop-ArtsandCrafts
 TinyBunny
 TinyCatcher
 TinyChef
@@ -107836,12 +107944,14 @@ Towers Heritage Demo
 TowersHeritageDemo
 Town Master
 Town Tower
+Town of Tinysville
 Town to City
 TownBrawl
 TownEmpire
 TownMaster
 TownTower
 Townlet
+TownofTinysville
 Towns
 TownsFolk
 TowntoCity
@@ -109304,6 +109414,7 @@ URAMESHIYA
 URAMESHIYA URAMESHIYA
 URAMESHIYAURAMESHIYA
 URBAN DISC GOLF
+URBAN ECHOES
 URBAN EXPLORER: BALDWIN
 URBAN FLOAT
 URBAN GOLF: HOT DOG EDITION
@@ -109892,6 +110003,7 @@ Urameshiya
 Urameshiya Urameshiya
 UrameshiyaUrameshiya
 Urban Disc Golf
+Urban Echoes
 Urban Explorer: Baldwin
 Urban Float
 Urban Golf: Hot Dog Edition
@@ -109902,6 +110014,7 @@ Urban Supermarket Simulator Demo
 Urban Undergrounds
 Urban runaway
 UrbanDiscGolf
+UrbanEchoes
 UrbanExplorer:Baldwin
 UrbanFloat
 UrbanGolf:HotDogEdition
@@ -110036,6 +110149,7 @@ VALKYRIEDRIVE
 VALKYRIEPROFILE
 VALLETTE
 VALLEY
+VALLIBERUM MEMORY CHALLENGES
 VALOO
 VALOR & BLADE
 VALOUR
@@ -110943,6 +111057,8 @@ ValkyrieProfile
 ValkyrieSaga
 Vallette
 Valley
+Valliberum Memory Challenges
+ValliberumMemoryChallenges
 Valoo
 Valor   Blade
 Valor & Blade
@@ -111951,6 +112067,7 @@ WAITFORIT
 WAITING FOR YOU AT THE END OF TIME
 WAITING FOR YOU IN HELL
 WAKABA
+WAKELOCKED
 WAKER
 WAKKA
 WALABER
@@ -113346,6 +113463,7 @@ Waiting for you at the end of time
 WaitingforYouinHell
 Waitingforyouattheendoftime
 Wakaba
+Wakelocked
 Wakka
 Walaber
 Wales
@@ -118072,6 +118190,7 @@ alcuin
 alcuin alcuin
 alcuinalcuin
 aldaris
+alderun
 ale abbey - monastery brewery tycoon
 alebound
 alek
@@ -128323,6 +128442,7 @@ director
 dirge of sorrows: a nation reborn
 dirt clicker
 dirt spoon in another world demo
+dirt town
 dirtbag MAHJONG
 dirtbag mahjong
 dirtbagMAHJONG
@@ -130337,6 +130457,7 @@ elwood o'neil
 elwood oneil
 elwoodo'neil
 elwoodoneil
+elya
 elysie
 elysium : blue den mansion
 elysium elect
@@ -130536,6 +130657,7 @@ enemyunknown
 energy
 enfant
 enfora star
+enforcers revolt
 engine
 engine software
 engine turbographx
@@ -131654,6 +131776,7 @@ fawe
 fawn the florist
 fay
 faybound : veils of magic
+fayfeather
 fazzy
 fboy
 fbs
@@ -132102,6 +132225,7 @@ fish hunters 🐟 supporter pack
 fish hunters: most lethal fishing simulator 🐟
 fish kisser
 fish lab demo
+fish on the floor
 fish to cats: catch & feed
 fish to dish: idle sushi
 fish with friends
@@ -132321,6 +132445,7 @@ flipside5
 flipto
 flirt simulator
 flirting with girls in fantasy world
+float your goat
 floating isle days
 flock around
 flood
@@ -133975,6 +134100,7 @@ get out! demo
 get set
 get set games
 get to orbit
+get your cards in a row
 get'trump`ed trivia
 getaway
 getawaythe
@@ -134383,6 +134509,7 @@ goblin cleanup
 goblin dish
 goblin goopmaxxing
 goblin lord wants me to become a virgin wizard by managing the brothel!?
+goblin must clean
 goblin quest iii
 goblin solitaire
 goblin vs princess
@@ -135793,6 +135920,7 @@ hatsunemikuprojectdiva
 hatsuneminase
 hatter
 haunt
+haunted house hellshift
 haunted house renovator
 haunted room : 205
 haunted: village
@@ -136363,6 +136491,7 @@ heroes of might and magic iii: horn of the abyss
 heroes of might and magic: olden era
 heroes of mount dragon
 heroes of retribution demo
+heroes of the forgotten land
 heroes of the seven islands
 heroes of the triangle: mask rush
 heroes unhinged
@@ -142478,6 +142607,7 @@ lost
 lost : taboo forest
 lost and found co.
 lost artifacts the ghost of florence
+lost bitcoin
 lost boys
 lost castle / 失落城堡
 lost castle 2
@@ -145669,6 +145799,7 @@ mooncraft
 moondusk masquerade
 moonfall: protocol
 moonlight chess
+moonlight cornelia
 moonlight peaks
 moonlight peaks - art book
 moonlight peaks original soundtrack
@@ -145676,6 +145807,7 @@ moonlight traveler
 moonlighter
 moonlighter 2: the endless vault
 moonlit cat diner
+moonlit journey:  homestead
 moonlost
 moonman: the game
 moonnight shift
@@ -146283,6 +146415,7 @@ my neet life
 my neko pet
 my new computer
 my oppai mommy makes me want to spill all of my company secrets
+my otaku girlfriend
 my party is grinding
 my party is grinding - stash pack ii
 my party is grinding - vanguard party
@@ -147041,6 +147174,7 @@ new life: silent river
 new star
 new star games
 new super mario bros
+new trivia unlocked!
 new world
 new world computing
 new york mysteries: the undying collector's edition
@@ -147195,6 +147329,7 @@ night of seven dreams
 night of the living bubble
 night of the oldbrand
 night of the stars
+night of the yokai
 night on bald mountain
 night patrol rules
 night patrol：barracks
@@ -147704,6 +147839,7 @@ nouveaux
 nouveaux membres
 nouveauxmembres
 nova
+nova 2
 nova drop
 nova games
 nova games ltd
@@ -147845,6 +147981,7 @@ numã©rique
 numérique
 nun and vampire
 nuoxygen
+nuria's redemption
 nurny battles HD
 nurny battles hd
 nurnybattlesHD
@@ -148617,6 +148754,7 @@ one last raid
 one last toast
 one man´s trash
 one man´s trash demo
+one million cubes
 one more 6ix
 one more adventure
 one more button
@@ -148702,6 +148840,7 @@ ooble gardens
 ooblets
 oola
 oolo
+oomi’s nook
 oops! inc. emergency center
 oops! you're the hero!
 oort protocol: perihelion
@@ -149225,6 +149364,7 @@ paddle together
 paddlenoid demo
 padget
 padworx
+pagans
 page
 page 44
 page 44 studios
@@ -150437,6 +150577,7 @@ pink
 pink banner
 pink bed
 pink dye
+pink light
 pinkbanner
 pinkbed
 pinkdye
@@ -150864,6 +151005,7 @@ plume
 plumo
 plump! dumb frog pond
 plumy
+plunderfall
 plungelo
 pluralys
 plus
@@ -152006,6 +152148,7 @@ puzzle bobble
 puzzle bobble everybubble!
 puzzle bobble mini
 puzzle depot
+puzzle duel: animal gem battle
 puzzle fireworks
 puzzle game
 puzzle jungle
@@ -153313,6 +153456,7 @@ return fire
 return from core
 return machine.love()
 return of the obra dinn
+return to campus ii: billionaire heir goes to school
 return to college
 return to dark castle
 return to lumia
@@ -155665,6 +155809,7 @@ shapefighter
 shapegames
 shapehero factory original soundtrack
 shapelab
+shapeless
 shaperaid
 shapes of memory: jigsaw puzzle
 shapesfoundry
@@ -156807,6 +156952,7 @@ snap & grab
 snapcats
 snapshot spirit live!
 snapshots
+snatchdeck
 snatcher
 snavenger
 snc
@@ -158278,6 +158424,7 @@ stilltrace
 sting
 stingerep1
 stitchlings
+stock den
 stock fighter
 stockage
 stocks
@@ -159914,6 +160061,7 @@ tech jump
 tech trap
 techchase
 techcrouch
+techfront
 techguardian: territory defense
 techiku
 techjump
@@ -160548,6 +160696,7 @@ the dark rites of arkham
 the darkblade
 the darkblade demo
 the darkness below
+the darkside detective
 the dead await
 the dead house
 the deadalus encounter
@@ -160617,6 +160766,7 @@ the empathy algorithm
 the empty eyes
 the empty halls
 the enchanted crayon
+the encroaching
 the end grows
 the end is nigh
 the end of gameplay
@@ -160749,6 +160899,7 @@ the groundskeeper
 the grove
 the guest
 the guest: home alone
+the guiding light
 the guiding spirit demo
 the guild 1 remake: europa 1410
 the gurgling
@@ -161418,6 +161569,7 @@ the witcher iii: wild hunt
 the wizard is sus
 the wizard's assistants
 the wolf among us remastered
+the wolf of tengri
 the woman above
 the woodman
 the woods
@@ -161913,11 +162065,13 @@ tidus
 tidy & bright: together at the christmas market
 tidy mart
 tidy spools
+tidy teddy
 tidy tokens
 tidy up
 tidy up christmas shop
 tidy up her toys demo
 tidy up the backrooms
+tidy up the christmas market
 tidy up the flower shop
 tidy up the grocery warehouse
 tie
@@ -162059,6 +162213,7 @@ tiny
 tiny birdtopia
 tiny bomber demo
 tiny bookshop
+tiny bookshop - arts and crafts
 tiny bunny
 tiny catcher
 tiny chef
@@ -162629,6 +162784,7 @@ towerofdruaga
 towers heritage demo
 towerstudios
 town master
+town of tinysville
 town to city
 town tower
 townbrawl
@@ -163825,6 +163981,7 @@ urameshiya
 urameshiya urameshiya
 urameshiyaurameshiya
 urban disc golf
+urban echoes
 urban explorer: baldwin
 urban float
 urban golf: hot dog edition
@@ -163951,6 +164108,7 @@ valkyriedrive
 valkyrieprofile
 vallette
 valley
+valliberum memory challenges
 valoo
 valor & blade
 valour
@@ -164801,6 +164959,7 @@ waitforit
 waiting for you at the end of time
 waiting for you in hell
 wakaba
+wakelocked
 waker
 wakka
 walaber
