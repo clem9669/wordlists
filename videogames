@@ -1863,6 +1863,7 @@
 ????/LoseGraceTale
 ????/Order of Kings
 ????1:??
+????2 Inner Scales 2
 ????3
 ????30 DAYS
 ????300?
@@ -2234,6 +2235,7 @@ A LITTLE AGE
 A LITTLE PERSPECTIVE
 A LITTLE PHYSICS ROGUELIKE
 A LITTLE SOUL AMONG SUNS
+A LONG JOURNEY
 A LOST MAN
 A LOVE LETTER IN SNOWFALL
 A LOVE LIKE BROKEN GLASS
@@ -2247,6 +2249,7 @@ A Little Age
 A Little Perspective
 A Little Physics Roguelike
 A Little Soul Among Suns
+A Long Journey
 A Lost Man
 A Love Letter in Snowfall
 A Love Like Broken Glass
@@ -2883,6 +2886,7 @@ AENIGMARCH
 AENOIC ABYSS
 AEON
 AEON FLAME
+AEONDECK
 AEONFLAME
 AEONS OF REBIRTH
 AERIA
@@ -3636,6 +3640,7 @@ ALittleAge
 ALittlePerspective
 ALittlePhysicsRoguelike
 ALittleSoulAmongSuns
+ALongJourney
 ALostMan
 ALoveLetterinSnowfall
 ALoveLikeBrokenGlass
@@ -4041,6 +4046,7 @@ ANOMALY EVOLUTION
 ANOMALY ISLAND
 ANOMALY JOBS : DATA CENTER
 ANOMALY OBSERVER
+ANOMALY PLANET
 ANOMALY REPORT
 ANOMALY ROOMS
 ANOMALY TUNNEL
@@ -4369,6 +4375,7 @@ ARCADE
 ARCADE ARCHITECT
 ARCADE AUDIENCE
 ARCADE BOSS SIMULATOR
+ARCADE COLLECTION: SNAKE, BRICK BREAKER, FALLING BLOCKS, TANK MAZE, PINBALL, MAZE LIGHTS
 ARCADE FOREVER
 ARCADE GALAXY
 ARCADE MOGUL
@@ -5892,6 +5899,7 @@ Aenoic Abyss
 AenoicAbyss
 Aeon
 Aeon Flame
+AeonDeck
 AeonFlame
 Aeons of Rebirth
 AeonsofRebirth
@@ -7182,6 +7190,7 @@ Anomaly Evolution
 Anomaly Island
 Anomaly Jobs : Data Center
 Anomaly Observer
+Anomaly Planet
 Anomaly Report
 Anomaly Rooms
 Anomaly Tunnel
@@ -7196,6 +7205,7 @@ AnomalyEvolution
 AnomalyIsland
 AnomalyJobs:DataCenter
 AnomalyObserver
+AnomalyPlanet
 AnomalyReport
 AnomalyRooms
 AnomalyTunnel
@@ -7539,6 +7549,7 @@ Arcade
 Arcade Architect
 Arcade Audience
 Arcade Boss Simulator
+Arcade Collection: Snake, Brick Breaker, Falling Blocks, Tank Maze, Pinball, Maze Lights
 Arcade Forever
 Arcade Galaxy
 Arcade Mogul
@@ -7553,6 +7564,7 @@ Arcade'sGreatestHits
 ArcadeArchitect
 ArcadeAudience
 ArcadeBossSimulator
+ArcadeCollection:Snake,BrickBreaker,FallingBlocks,TankMaze,Pinball,MazeLights
 ArcadeForever
 ArcadeGalaxy
 ArcadeMogul
@@ -9527,6 +9539,7 @@ BATTLETABS
 BATTLETOADS
 BATTLEWRIGHTS
 BATTLEZONE
+BATUR
 BATYA IN THE BUILDING: 10 YEARS LATER
 BAUDVILLE
 BAY
@@ -11052,6 +11065,7 @@ BOOKEM
 BOOKER
 BOOKER DEWITT
 BOOKERDEWITT
+BOOKISH BUDDIES: BOOKSTORE SIMULATOR
 BOOKLET'S BIG STORY
 BOOKS
 BOOKS & BLOOD
@@ -11090,6 +11104,7 @@ BORAI
 BORAI CHO
 BORAICHO
 BORDER OVERLOAD
+BORDERFALL
 BORDERLANDS
 BORDERLANDS 3
 BORDERLANDS 4
@@ -11740,6 +11755,7 @@ BUKISETBUKISET
 BUKKA
 BUKKA GAMES
 BUKKAGAMES
+BULB KEEPER: TIDY UP THE NIGHT
 BULBIKMIN
 BULBIT
 BULBLAX
@@ -12764,6 +12780,7 @@ BattlestarGalactica:ScatteredHopes-OriginalSoundtrack
 Battletoads
 Battlewrights
 Battlezone
+Batur
 Batya in the Building: 10 Years Later
 BatyaintheBuilding:10YearsLater
 Baudville
@@ -14601,6 +14618,8 @@ Bookem
 Booker
 Booker DeWitt
 BookerDeWitt
+Bookish Buddies: Bookstore Simulator
+BookishBuddies:BookstoreSimulator
 Booklet s Big Story
 Booklet's Big Story
 Booklet'sBigStory
@@ -14646,6 +14665,7 @@ Bootleg
 Boots
 Border Overload
 BorderOverload
+Borderfall
 Borderlands
 Borderlands 3
 Borderlands 4
@@ -15450,6 +15470,8 @@ BukisetBukiset
 Bukka
 Bukka Games
 BukkaGames
+Bulb Keeper: Tidy up the Night
+BulbKeeper:TidyuptheNight
 Bulbikmin
 Bulblax
 Bulby
@@ -16083,6 +16105,7 @@ CAPPU DUNGEON
 CAPPY
 CAPRI
 CAPRI CARE
+CAPRICE: RISE OR RUIN
 CAPSOUL
 CAPSTONE
 CAPSULE LOVER
@@ -16975,6 +16998,7 @@ CHELTENHAM
 CHEMICAL PLANT WORKER SIMULATOR
 CHEMISTOWER
 CHEMISTRY
+CHEMISTRY LAB
 CHEN
 CHEN LIN
 CHENE
@@ -17320,6 +17344,7 @@ CHRONOMINION IDLER
 CHRONOQUARTZ
 CHRONOQUEST VR
 CHRONOREWIND: THE GREAT RITUAL
+CHRONOROMANCER
 CHRONOSMITH'S SAGA
 CHRONOSOFT
 CHRONOSURGE: ECHOES OF THE VOID
@@ -17353,6 +17378,7 @@ CHUNKY KONG
 CHUNKYKONG
 CHUNLI
 CHUNSOFT
+CHUZZLE 2
 CHYMA AND THE TOLL OF TIME
 CHÈVRE
 CI
@@ -17384,6 +17410,7 @@ CINEMA THEATER TYCOON
 CINEMALANDVR
 CINEMAWARE
 CINEMAX
+CINEPHILE: TIDY UP THE MOVIE STORE
 CINERIS IV
 CINERISIV
 CINESCAPE VR
@@ -19826,6 +19853,8 @@ Cappy
 Capri
 Capri Care
 CapriCare
+Caprice: Rise or Ruin
+Caprice:RiseorRuin
 Capsoul
 Capstone
 Capsule Lover
@@ -20909,6 +20938,8 @@ Chemical Plant Worker Simulator
 ChemicalPlantWorkerSimulator
 Chemistower
 Chemistry
+Chemistry Lab
+ChemistryLab
 Chen
 Chen Lin
 ChenLin
@@ -21359,6 +21390,7 @@ Chronomaze:GravityMaze
 Chronominion Idler
 ChronominionIdler
 Chronoquartz
+Chronoromancer
 Chronosmith s Saga
 Chronosmith's Saga
 Chronosmith'sSaga
@@ -21396,6 +21428,8 @@ Chunky
 Chunky Kong
 ChunkyKong
 Chunsoft
+Chuzzle 2
+Chuzzle2
 Chyma and the Toll of Time
 ChymaandtheTollofTime
 Chépaki
@@ -21427,6 +21461,8 @@ CinemaLandVR
 CinemaTheaterTycoon
 Cinemaware
 Cinemax
+Cinephile: Tidy Up The Movie Store
+Cinephile:TidyUpTheMovieStore
 Cing
 CiniCross
 Cinnabar
@@ -24417,6 +24453,7 @@ DATACENTER TYCOON
 DATADESIGN
 DATAEAST
 DATAEASTUSA
+DATAFACTORY
 DATAM
 DATAM POLYSTER
 DATAM Polyster
@@ -25204,6 +25241,7 @@ DESK TOP RACER
 DESKBLOOM
 DESKCAT
 DESKFAMILIAR
+DESKFARM: IDLE GARDEN
 DESKIE
 DESKLAYER
 DESKTANK
@@ -25263,6 +25301,7 @@ DESKTOP SNAIL ASSASSIN
 DESKTOP STRIPPER
 DESKTOP SURVIVORS 98
 DESKTOP TAXI
+DESKTOP TERRARIUM
 DESKTOP TIDE
 DESKTOP TINY TIDES
 DESKTOP WAIFU
@@ -26958,6 +26997,7 @@ DUCK SIDE OF THE MOON SOUNDTRACK
 DUCK TALES
 DUCK YOUR FRIENDS
 DUCKHUNT
+DUCKLOAD
 DUCKSTEP
 DUCKTALES
 DUCKTILE
@@ -27623,6 +27663,7 @@ DataCenterTycoon
 DataDesign
 DataEast
 DataEastUSA
+DataFactory
 DataSoft
 DataSurvivor
 DataTrek
@@ -28622,6 +28663,8 @@ Desk Pixie
 Desk Top Racer
 DeskBloom
 DeskFamiliar
+DeskFarm: Idle Garden
+DeskFarm:IdleGarden
 DeskGarden
 DeskKanojo
 DeskLayer
@@ -28694,6 +28737,7 @@ Desktop Snail Assassin
 Desktop Stripper
 Desktop Survivors 98
 Desktop Taxi
+Desktop Terrarium
 Desktop Tide
 Desktop Tiny Tides
 Desktop Waifu
@@ -28758,6 +28802,7 @@ DesktopSnailAssassin
 DesktopStripper
 DesktopSurvivors98
 DesktopTaxi
+DesktopTerrarium
 DesktopTide
 DesktopTinyTides
 DesktopWaifu
@@ -30753,6 +30798,7 @@ DuckHunt
 DuckSideoftheMoonSoundtrack
 DuckTales
 DuckYourFriends
+Duckload
 Duckstep
 Ducktile
 Dude Simulator: My Apologies
@@ -32488,6 +32534,7 @@ ESPIOTHECHAMELEON
 ESPIRE 1: VR OPERATIVE
 ESPIRITO DELUSION
 ESPN
+ESPORTS  CAREER SIMULATOR 2027
 ESPORTS MANAGER 2026
 ESPRIT
 ESPRITS
@@ -32624,7 +32671,10 @@ EUROSPORT
 EUSTACHE
 EUTECHNYX
 EVA
+EVA AWAKENING
+EVA Awakening
 EVA COZESOUCI
+EVAAwakening
 EVACOZESOUCI
 EVACUATION ZONE: TAMPERE
 EVADES X
@@ -34275,7 +34325,9 @@ Espire 1: VR Operative
 Espire1:VROperative
 Espirito Delusion
 EspiritoDelusion
+Esports  Career Simulator 2027
 Esports Manager 2026
+EsportsCareerSimulator2027
 EsportsManager2026
 Esprit
 Esqapes: Voyages
@@ -34969,6 +35021,7 @@ FALL LINE STUDIO
 FALL OF AN EMPIRE
 FALL OF BALI
 FALL OF GORITHIA: NYM'S FATE (DEMO)
+FALL OFF REACH
 FALL QUEEN
 FALL WITH FRIENDS
 FALLEN ANGEL: HELL SURVIVAL
@@ -35763,6 +35816,7 @@ FISHINGROD
 FISHING：ACROSS CHINA
 FISHKISSER
 FISHLABS
+FISHPALS
 FISHPOND
 FISH³: FIRST CATCH
 FISH³:FIRSTCATCH
@@ -37138,6 +37192,7 @@ Fall Asleep
 Fall Cat
 Fall Line
 Fall Line Studio
+Fall Off Reach
 Fall Queen
 Fall With Friends
 Fall of Bali
@@ -37149,6 +37204,7 @@ FallAsleep
 FallCat
 FallLine
 FallLineStudio
+FallOffReach
 FallQueen
 FallWithFriends
 Fallen Angel: Hell Survival
@@ -38161,6 +38217,7 @@ Fishing：Across china
 Fishing：Acrosschina
 Fishlabs
 FishontheFloor
+Fishpals
 FishtoCats:Catch&Feed
 FishtoDish:IdleSushi
 FishwithFriends
@@ -40126,6 +40183,7 @@ GAS N CARS
 GAS POWERED
 GAS POWERED GAMES
 GAS STATION STORY
+GASLAMP CASES 11: THE HAUNTING OF FOGLEY MANOR
 GASLAMP CASES 6: HAUNTED WATERS
 GASLAMP CASES 8: QUEST FOR THE RELIC
 GASLAMP CASES 9: THE GHOST OF AUTMATON CITY
@@ -40292,6 +40350,7 @@ GENERAL CHAOS
 GENERAL COMPUTER
 GENERAL COMPUTER CORPORATION
 GENERAL IDLER
+GENERAL JEON
 GENERAL PLEASE BREAK THROUGH
 GENERAL QUARTERS
 GENERAL QUARTERS SOFTWARE
@@ -41182,6 +41241,7 @@ GRANBLUE FANTASY: RELINK - ENDLESS RAGNAROK (STANDARD EDITION)
 GRANBLUE FANTASY: RELINK - ENDLESS RAGNAROK UPGRADE KIT (STANDARD EDITION)
 GRAND
 GRAND BATTLE SWAN COLOSSEUM
+GRAND BONK: CO-OP HORDE SURVIVAL
 GRAND CRU: THE WINE MAKER
 GRAND DONALD TRUMP SIMULATOR
 GRAND EMPRISE 2: PORTALS APART
@@ -42355,9 +42415,11 @@ GasNCars
 GasPowered
 GasPoweredGames
 GasStationStory
+Gaslamp Cases 11: The Haunting of Fogley Manor
 Gaslamp Cases 6: Haunted Waters
 Gaslamp Cases 8: Quest for the Relic
 Gaslamp Cases 9: The Ghost of Autmaton City
+GaslampCases11:TheHauntingofFogleyManor
 GaslampCases6:HauntedWaters
 GaslampCases8:QuestfortheRelic
 GaslampCases9:TheGhostofAutmatonCity
@@ -42518,6 +42580,7 @@ General
 General Chaos
 General Computer
 General Computer Corporation
+General Jeon
 General Quarters
 General Quarters Software
 General Tactics: An Shi Rebellion
@@ -42525,6 +42588,7 @@ General please break through
 GeneralChaos
 GeneralComputer
 GeneralComputerCorporation
+GeneralJeon
 GeneralQuarters
 GeneralQuartersSoftware
 GeneralTactics:AnShiRebellion
@@ -43565,6 +43629,8 @@ GranblueFantasy:Relink-EndlessRagnarok(StandardEdition)
 GranblueFantasy:Relink-EndlessRagnarokUpgradeKit(StandardEdition)
 Grand
 Grand Battle Swan Colosseum
+Grand Bonk: Co op Horde Survival
+Grand Bonk: Co-op Horde Survival
 Grand Cru: The Wine Maker
 Grand Donald Trump Simulator
 Grand Emprise 2: Portals Apart
@@ -43590,6 +43656,7 @@ Grand Vegas Casino
 Grand Waddle Dee
 Grand vizir du chaos
 GrandBattleSwanColosseum
+GrandBonk:Co-opHordeSurvival
 GrandCru:TheWineMaker
 GrandDonaldTrumpSimulator
 GrandEmprise2:PortalsApart
@@ -53699,6 +53766,7 @@ KABUKABU
 KABUKI
 KABURAGI
 KABUTO PARK
+KACHOW KART RACING
 KACTI
 KACTI KACTI
 KACTIKACTI
@@ -55017,6 +55085,8 @@ Kabuki
 Kaburagi
 Kabuto Park
 KabutoPark
+Kachow Kart Racing
+KachowKartRacing
 Kacti
 Kacti Kacti
 KactiKacti
@@ -57079,6 +57149,7 @@ LEAPINGLIZARDSOFTWARE
 LEAPINGLIZARDSOFTWAREINC
 LEARN CHINESE WITH 1000 PRINCES
 LEARN JAPANESE OR... DIE!
+LEARN TO LOVE
 LEARN-E
 LEARNCHINESEWITH1000PRINCES
 LEARNING
@@ -58271,6 +58342,7 @@ LORICIELS
 LORQUE
 LORT
 LOS
+LOS CUENTOS DE FROX
 LOS ILUMINADOS
 LOSER GOT ISEKAI’D – SEX, SIDE JOBS, AND ODD TASKS
 LOSER NAMED HANA
@@ -59392,9 +59464,11 @@ LeapingLizardSoftware
 LeapingLizardSoftwareInc
 Learn E
 Learn Japanese or... Die!
+Learn To Love
 Learn-E
 LearnJapaneseor...Die!
 LearnTestQuestions
+LearnToLove
 Learning
 Learning The Maths
 LearningTheMaths
@@ -60715,7 +60789,9 @@ Lorenzon
 Loriciel
 Loriciels
 Los
+Los Cuentos de Frox
 Los Iluminados
+LosCuentosdeFrox
 LosIluminados
 Loser Got Isekai'd - Sex, Side Jobs, and Odd Tasks
 Loser Got Isekai’d – Sex, Side Jobs, and Odd Tasks
@@ -64671,6 +64747,7 @@ MUGI
 MUGIPUNCH
 MUGNAIO
 MUHE SPACE
+MUHIT
 MUKKE: MUSIC MACHINE
 MUKKE: Music Machine
 MUKKE:MusicMachine
@@ -68823,6 +68900,7 @@ MugiPunch
 Mugnaio
 Muhe space
 Muhespace
+Muhit
 Mule
 Mule Spawn
 Mule Spawn Egg
@@ -70896,7 +70974,10 @@ NTR LIVE BROADCAST!? WHILE ON PHONE WITH HER BOYFTIEND, FROM BEHIND...SOUNDTRACK
 NTR Live Broadcast!? While on Phone with Her Boyfriend, From Behind...
 NTR Live Broadcast!? While on Phone with Her Boyftiend, From Behind...Soundtrack
 NTR NEKO MAID: EROTIC FAVOR
+NTR NOVELS - THE ELF NEXT SOLSTICE
 NTR Neko Maid: Erotic Favor
+NTR Novels   The Elf Next Solstice
+NTR Novels - The Elf Next Solstice
 NTR OFFICE
 NTR Office
 NTR SEXY GIRL WITH COLD-HEARDED
@@ -70929,6 +71010,7 @@ NTRLIFE
 NTRLiveBroadcast!?WhileonPhonewithHerBoyfriend,FromBehind...
 NTRLiveBroadcast!?WhileonPhonewithHerBoyftiend,FromBehind...Soundtrack
 NTRNekoMaid:EroticFavor
+NTRNovels-TheElfNextSolstice
 NTROffice
 NTRSexygirlwithCold-hearded
 NTRSneakyGirlfriendEpisode1
@@ -73409,6 +73491,7 @@ ONE LAST TOAST
 ONE MAN´S TRASH
 ONE MAN´S TRASH DEMO
 ONE MILLION CUBES
+ONE MILLION SHOTS
 ONE MORE 6IX
 ONE MORE ADVENTURE
 ONE MORE BUTTON
@@ -74743,6 +74826,7 @@ One Man's Trash
 One Man's Trash Demo
 One Man´s Trash
 One Man´s Trash Demo
+One Million Shots
 One More 6ix
 One More Adventure
 One More Button
@@ -74794,6 +74878,7 @@ OneLastRaid
 OneLastToast
 OneMan´sTrash
 OneMan´sTrashDemo
+OneMillionShots
 OneMore6ix
 OneMoreAdventure
 OneMoreButton
@@ -76538,6 +76623,7 @@ PETROV
 PETS THERAPY - DESKTOP PETS
 PETSIDLE
 PETZ
+PEWPEW LIVE 2
 PF.MAGIC
 PF.Magic
 PFMAGIC
@@ -77501,6 +77587,7 @@ POLICE QUEST
 POLICE STORIES
 POLICEQUEST
 POLICROMIX
+POLIS
 POLITBURO SIMULATOR
 POLITICAL
 POLITICAL MACHINE
@@ -79652,6 +79739,8 @@ Pets Therapy - Desktop Pets
 PetsIdle
 PetsTherapy-DesktopPets
 Petz
+PewPew Live 2
+PewPewLive2
 Phairos Studio
 PhairosStudio
 Phan
@@ -84419,6 +84508,7 @@ ROLENTO
 ROLENTO SCHUGERG
 ROLENTOSCHUGERG
 ROLL A BLADE
+ROLL FIVE
 ROLL TO FREEDOM
 ROLL TO RICHES
 ROLL TO RUIN
@@ -84568,6 +84658,7 @@ ROPOKO for Steam
 ROPOKOforSteam
 ROPOS
 RORASUKETO
+RORIOS
 ROSA s Quest
 ROSA'S QUEST
 ROSA's Quest
@@ -86494,6 +86585,7 @@ RizzTheGothGirl🖤🔞
 RnGesus Slayer
 RnGesusSlayer
 RoPos
+RoRiOS
 Roach Post
 Roach Royale
 RoachPost
@@ -86898,12 +86990,14 @@ Rolento
 Rolento Schugerg
 RolentoSchugerg
 Roll A Blade
+Roll Five
 Roll To Freedom
 Roll to Riches
 Roll to Ruin
 RollABlade
 RollBot
 RollCats
+RollFive
 RollToFreedom
 Rollbound
 Roller
@@ -109749,6 +109843,7 @@ UNDERWATER
 UNDERWATER DUO
 UNDESIRED CATCH
 UNDICED
+UNDIVIDED
 UNDUSTED: LETTERS FROM THE PAST
 UNDYING
 UNDYING FLOWER
@@ -117177,6 +117272,7 @@ ZEUS
 ZEUS SOFTWARE
 ZEUSSOFTWARE
 ZHANG
+ZIFIR: CARDS OF THE DEPTHS
 ZIGO
 ZIGO D'ACOSTA
 ZIGO DACOSTA
@@ -117558,6 +117654,8 @@ Zeus
 Zeus Software
 ZeusSoftware
 Zhang
+Zifir: Cards of the Depths
+Zifir:CardsoftheDepths
 Zigo
 Zigo d'Acosta
 Zigo dAcosta
@@ -117928,6 +118026,7 @@ a little age
 a little perspective
 a little physics roguelike
 a little soul among suns
+a long journey
 a lost man
 a love letter in snowfall
 a love like broken glass
@@ -118392,6 +118491,7 @@ aenigmarch
 aenoic abyss
 aeon
 aeon flame
+aeondeck
 aeonflame
 aeons of rebirth
 aeria
@@ -119420,6 +119520,7 @@ anomaly evolution
 anomaly island
 anomaly jobs : data center
 anomaly observer
+anomaly planet
 anomaly report
 anomaly rooms
 anomaly tunnel
@@ -119721,6 +119822,7 @@ arcade
 arcade architect
 arcade audience
 arcade boss simulator
+arcade collection: snake, brick breaker, falling blocks, tank maze, pinball, maze lights
 arcade forever
 arcade galaxy
 arcade mogul
@@ -121423,6 +121525,7 @@ battletabs
 battletoads
 battlewrights
 battlezone
+batur
 batya in the building: 10 years later
 baudville
 bay
@@ -122886,6 +122989,7 @@ bookem
 booker
 booker dewitt
 bookerdewitt
+bookish buddies: bookstore simulator
 booklet's big story
 books
 books & blood
@@ -122921,6 +123025,7 @@ borai
 borai cho
 boraicho
 border overload
+borderfall
 borderlands
 borderlands 3
 borderlands 4
@@ -123551,6 +123656,7 @@ bukisetbukiset
 bukka
 bukka games
 bukkagames
+bulb keeper: tidy up the night
 bulbikmin
 bulbit
 bulblax
@@ -124106,6 +124212,7 @@ cappu dungeon
 cappy
 capri
 capri care
+caprice: rise or ruin
 capsoul
 capstone
 capsule lover
@@ -124937,6 +125044,7 @@ cheltenham
 chemical plant worker simulator
 chemistower
 chemistry
+chemistry lab
 chen
 chen lin
 chene
@@ -125284,6 +125392,7 @@ chronominion idler
 chronoquartz
 chronoquest vr
 chronorewind: the great ritual
+chronoromancer
 chronosmith's saga
 chronosoft
 chronosurge: echoes of the void
@@ -125314,6 +125423,7 @@ chunky kong
 chunkykong
 chunli
 chunsoft
+chuzzle 2
 chyma and the toll of time
 chèvre
 chépaki
@@ -125345,6 +125455,7 @@ cinema theater tycoon
 cinemalandvr
 cinemaware
 cinemax
+cinephile: tidy up the movie store
 cineris iv
 cinescape vr
 cing
@@ -127743,6 +127854,7 @@ datacenter tycoon
 datadesign
 dataeast
 dataeastusa
+datafactory
 datam
 datam polyster
 dataminers
@@ -128479,6 +128591,7 @@ desk top racer
 deskbloom
 deskcat
 deskfamiliar
+deskfarm: idle garden
 deskie
 desklayer
 desktank
@@ -128538,6 +128651,7 @@ desktop snail assassin
 desktop stripper
 desktop survivors 98
 desktop taxi
+desktop terrarium
 desktop tide
 desktop tiny tides
 desktop waifu
@@ -130101,6 +130215,7 @@ duck side of the moon soundtrack
 duck tales
 duck your friends
 duckhunt
+duckload
 duckstep
 ducktales
 ducktile
@@ -131613,6 +131728,7 @@ espiothechameleon
 espire 1: vr operative
 espirito delusion
 espn
+esports  career simulator 2027
 esports manager 2026
 esprit
 esprits
@@ -131742,6 +131858,7 @@ eurosport
 eustache
 eutechnyx
 eva
+eva awakening
 eva cozesouci
 eva cozésouci
 evacozesouci
@@ -132158,6 +132275,7 @@ fall line studio
 fall of an empire
 fall of bali
 fall of gorithia: nym's fate (demo)
+fall off reach
 fall queen
 fall with friends
 fallen angel: hell survival
@@ -132889,6 +133007,7 @@ fishingcactus
 fishingrod
 fishing：across china
 fishlabs
+fishpals
 fishpond
 fish³: first catch
 fissionchip
@@ -134469,6 +134588,7 @@ gas n cars
 gas powered
 gas powered games
 gas station story
+gaslamp cases 11: the haunting of fogley manor
 gaslamp cases 6: haunted waters
 gaslamp cases 8: quest for the relic
 gaslamp cases 9: the ghost of autmaton city
@@ -134614,6 +134734,7 @@ general chaos
 general computer
 general computer corporation
 general idler
+general jeon
 general please break through
 general quarters
 general quarters software
@@ -135464,6 +135585,7 @@ granblue fantasy: relink - endless ragnarok (standard edition)
 granblue fantasy: relink - endless ragnarok upgrade kit (standard edition)
 grand
 grand battle swan colosseum
+grand bonk: co-op horde survival
 grand cru: the wine maker
 grand donald trump simulator
 grand emprise 2: portals apart
@@ -140262,6 +140384,7 @@ kabukabu
 kabuki
 kaburagi
 kabuto park
+kachow kart racing
 kacti
 kacti kacti
 kactikacti
@@ -142104,6 +142227,7 @@ leapinglizardsoftware
 leapinglizardsoftwareinc
 learn chinese with 1000 princes
 learn japanese or... die!
+learn to love
 learn-e
 learning
 learning the maths
@@ -143259,6 +143383,7 @@ loriciels
 lorque
 lort
 los
+los cuentos de frox
 los iluminados
 loser got isekai’d – sex, side jobs, and odd tasks
 loser named hana
@@ -146882,6 +147007,7 @@ mugi
 mugipunch
 mugnaio
 muhe space
+muhit
 mukke: music machine
 mule
 mule spawn
@@ -148588,6 +148714,7 @@ ntr life
 ntr live broadcast!? while on phone with her boyfriend, from behind...
 ntr live broadcast!? while on phone with her boyftiend, from behind...soundtrack
 ntr neko maid: erotic favor
+ntr novels - the elf next solstice
 ntr office
 ntr sexy girl with cold-hearded
 ntr sneaky girlfriend episode 1
@@ -149434,6 +149561,7 @@ one last toast
 one man´s trash
 one man´s trash demo
 one million cubes
+one million shots
 one more 6ix
 one more adventure
 one more button
@@ -150905,6 +151033,7 @@ petrov
 pets therapy - desktop pets
 petsidle
 petz
+pewpew live 2
 pf.magic
 pfmagic
 pga
@@ -151861,6 +151990,7 @@ police quest
 police stories
 policequest
 policromix
+polis
 politburo simulator
 political
 political machine
@@ -154767,6 +154897,7 @@ rolento
 rolento schugerg
 rolentoschugerg
 roll a blade
+roll five
 roll to freedom
 roll to riches
 roll to ruin
@@ -154895,6 +155026,7 @@ ropes - race edition
 ropoko for steam
 ropos
 rorasuketo
+rorios
 rosa's quest
 rosalie
 rosalina
@@ -164567,6 +164699,7 @@ underwater
 underwater duo
 undesired catch
 undiced
+undivided
 undusted: letters from the past
 undying
 undying flower
@@ -167680,6 +167813,7 @@ zeus
 zeus software
 zeussoftware
 zhang
+zifir: cards of the depths
 zigo
 zigo d'acosta
 zigo dacosta
@@ -168230,6 +168364,7 @@ zèbre
 何度目かの式
 你好！我们还有场恋爱没谈 番外篇
 你好！我们还有场恋爱没谈-番外篇
+你摆我猜
 你救世主播？
 你的牛子
 依灵修仙
@@ -168426,6 +168561,10 @@ zèbre
 天亮之后
 天使过家家
 天平游戏1:抉择
+天平游戏2 INNER SCALES 2
+天平游戏2 Inner Scales 2
+天平游戏2 inner scales 2
+天平游戏2InnerScales2
 天朝相亲图鉴
 太和的疯狂农场 TAIHE'S CRAZY FARM
 太和的疯狂农场 Taihe s Crazy Farm
